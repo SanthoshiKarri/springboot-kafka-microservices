@@ -1,0 +1,33 @@
+# Build outputs
+target/
+*.class
+
+# IDE/editor
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs/temp
+*.log
+*.tmp
+*.bak
+docker-build.log
+check-report.txt
+check-everything.sh
+final-audit-report.txt
+final_project_audit.sh
+
+# Environment/secrets
+.env
+.env.*
+application-secret.yml
+application-secrets.yml
+
+# Maven wrapper cache
+
+# Local runtime
+*.pid

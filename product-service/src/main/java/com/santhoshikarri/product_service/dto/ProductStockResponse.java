@@ -1,0 +1,15 @@
+package com.santhoshikarri.product_service.dto;
+
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+import com.santhoshikarri.product_service.dto.product.ProductResponseDto;
+
+
+@AllArgsConstructor
+@NoArgsConstructor
+@Data
+public class ProductStockResponse {
+    private ProductResponseDto product;
+}
